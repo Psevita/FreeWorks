@@ -10,4 +10,4 @@ Panel de control web para freelancers: proyectos, entregables con archivos simul
 docker build -t freeworks-mvp:latest .
 docker run -d -p 8080:80 --name freeworks freeworks-mvp:latest
 
-Listo para entrega de Cátedra / Solemne 2.
+Solemne 2.
